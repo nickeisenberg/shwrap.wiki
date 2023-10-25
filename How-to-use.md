@@ -17,3 +17,20 @@ This method will allow the easiest access of `pyaws` within a python script. In 
 3. `cd` out of this directory and now `python` should be able to import `pyaws`. Note that you need to repeat this processes each time you create a new `venv`.
 
 </details>
+
+### Saving to a local directory
+<details>
+<summary>Show instructions</summary>
+
+1. To keep things organized, I would create a `gitrepos` folder in your home directory with `mkdir ~/gitrepos`.
+
+2. `cd` into this directory and clone the master branch of the repo with `git clone --branch master <remote-repo-url>`
+
+3. Now each time you what to import `pyaws` into a python script, you need to add the following to the top of your script
+```
+from sys import path                                                           ▕
+path.append("/home/nicholas/GitRepos/pyaws")
+import pyaws
+```
+4. Everything should work now.
+</details>
