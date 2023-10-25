@@ -22,6 +22,8 @@ This method will allow the easiest access of `pyaws` within a python script. In 
 <details>
 <summary>Show instructions</summary>
 
+This method will not give you autocomplete on function inputs inside you IDE.
+
 1. To keep things organized, I would create a `gitrepos` folder in your home directory with `mkdir ~/gitrepos`.
 
 2. `cd` into this directory and clone the master branch of the repo with `git clone --branch master <remote-repo-url>`
@@ -30,7 +32,6 @@ This method will allow the easiest access of `pyaws` within a python script. In 
 ```
 from sys import path                                                           ▕
 path.append("/home/nicholas/GitRepos/pyaws")
-import pyaws
 ```
 4. Everything should work now.
 </details>
