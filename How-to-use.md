@@ -1,5 +1,13 @@
 You can use pyaws in a couple of ways.
 
+### Saving with `localpip`
+<details>
+<summary>Show instructions</summary>
+
+To install with `localpip` just run `localpip --package pyaws --install <gitrepo_http>`
+
+</details>
+
 ### Saving to `site-packages`
 <details>
 <summary>Show instructions</summary>
