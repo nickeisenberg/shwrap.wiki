@@ -8,11 +8,11 @@ To install with `localpip` just run `localpip --package pyaws --install <gitrepo
 
 </details>
 
-### Saving to `site-packages`
+### Saving to `site-packages` (Preferred Method)
 <details>
 <summary>Show instructions</summary>
 
-This method will allow the easiest access of `pyaws` within a python script. In other words, `import pyaws` should run without issue. However, I have not tested this on a computer other than mine so there may be some bugs that we need to work out.
+This method will give the same functionality as the `localpip` method but requires more steps.
 
 1. Within the terminal, run the command `pip show pip` and take note of the `Location` response that this command gives you. This will list where you current python environment looks for libraries. 
 
@@ -26,7 +26,7 @@ This method will allow the easiest access of `pyaws` within a python script. In 
 
 </details>
 
-### Saving to a local directory
+### Saving to a local directory (Not preferred)
 <details>
 <summary>Show instructions</summary>
 
