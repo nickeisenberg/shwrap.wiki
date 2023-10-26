@@ -1,10 +1,10 @@
 You can use pyaws in a couple of ways.
 
-### Saving with `gpip` (Preferred Method)
+### Installing with `gpip` (Preferred Method)
 <details>
 <summary>Show instructions</summary>
 
-`gpip` is essentially a `git` helper script that allows for a quick and easy way to create a python library and save the library to the location of your computer where `python` looks for the other existing libraries. At its core, all `gpip` does is clone git repos to the ocation on your computer where `python` looks for libraries. `gpip` also recognizes actively sourced virtual-environments so that if `gpip --install <gitrepo_http>` is run while in an actively-sources virtual-environment, the `gpip` with clone the repo to this specific virtual-environment's `site-packages` folder. The following is the source-code for `gpip`. See below for how to use to install `pyaws`. 
+`gpip` is essentially a `git` helper script that allows for a quick and easy way to create a python library and save the library to the location of your computer where `python` looks for the other existing libraries. At its core, all `gpip` does is clone git repos to the location on your computer where `python` looks for libraries. `gpip` also recognizes actively sourced virtual-environments so that if `gpip --install <gitrepo_http>` is run while a virtual-environment is actively soured, then `gpip` will clone the repo to this specific virtual-environment's `site-packages` folder. The following is the source-code for `gpip`. See below for how to use to install `pyaws`. 
 
 ```
 #! /bin/bash
@@ -105,7 +105,7 @@ gpip() {
 }
 ```
 
-To use `gpip`, copy the above source code and place place it somewhere one your computer and then source the file. The easiest way to do this is to place `gpip` in either the bottom of your `.bashrc` or `.bash_profile`.
+To use `gpip`, copy the above source code and place place it somewhere on your computer and then source the file. The easiest way to do this is to place `gpip` in either the bottom of your `.bashrc` or `.bash_profile`.
 
 To install with `gpip` just run `gpip --install <gitrepo_http>`. What this will do is use `pip show pip` to find where your current environment looks for `python` libraries and then run `git clone <repo_http>` inside that folder so that the master branch of `pyaws` is now located in the same folder as all your other `python` libraries. This way when you open up a python script within this environment, `pyaws` will be recognized and importable into your script. 
 
@@ -113,7 +113,7 @@ When changes are made to the master branch of `pyaws`, then runnning `gpip --pac
 
 </details>
 
-### Saving to `site-packages`
+### Manually cloning to `site-packages`
 <details>
 <summary>Show instructions</summary>
 
