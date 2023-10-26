@@ -4,7 +4,7 @@ You can use pyaws in a couple of ways.
 <details>
 <summary>Show instructions</summary>
 
-`gpip` allows for a quick and easy way to create a python library and save the library to the location of your computer where `python` looks for the other existing libraries. `gpip` also recognized actively sourced virtual-environments.  
+`gpip` is essentially a `git` helper script that allows for a quick and easy way to create a python library and save the library to the location of your computer where `python` looks for the other existing libraries. `gpip` also recognizes actively sourced virtual-environments. The following is the source-code for `gpip`. See below for how to use to install `pyaws`. 
 
 ```
 #! /bin/bash
@@ -105,9 +105,11 @@ gpip() {
 }
 ```
 
+To use `gpip`, copy the above source code and place place it somewhere one your computer and then source the file. The easiest way to do this is to place `gpip` in either the bottom of your `.bashrc` or `.bash_profile`.
 
+To install with `gpip` just run `gpip --install <gitrepo_http>`. What this will do is use `pip show pip` to find where your current environment looks for `python` libraries and then run `git clone <repo_http>` inside that folder so that the master branch of `pyaws` is now located in the same folder as all your other `python` libraries. This way when you open up a python script within this environment, `pyaws` will be recognized and importable into your script. 
 
-To install with `localpip` just run `localpip --package pyaws --install <gitrepo_http>`
+When changes are made to the master branch of `pyaws`, then runnning `gpip --package-name pyaws --update` will reset the head of `pyaws` to the current commit. Other features of `gpip` can be seen by running `gpip --help`.
 
 </details>
 
