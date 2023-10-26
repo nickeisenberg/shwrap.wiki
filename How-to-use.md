@@ -117,7 +117,7 @@ When changes are made to the master branch of `pyaws`, then runnning `gpip --pac
 <details>
 <summary>Show instructions</summary>
 
-This method will give the same functionality as the `localpip` method but requires more steps.
+This method will give the same functionality as the `gpip` method but requires more steps.
 
 1. Within the terminal, run the command `pip show pip` and take note of the `Location` response that this command gives you. This will list where you current python environment looks for libraries. 
 
@@ -129,22 +129,24 @@ This method will give the same functionality as the `localpip` method but requir
 
 3. `cd` out of this directory and now `python` should be able to import `pyaws`. Note that you need to repeat this processes each time you create a new `venv`.
 
+Note that each time an update is made to `pyaws`, you will need to `cd` back to the folder and run `git pull`.
+
 </details>
 
-### Saving to a local directory (Not preferred)
+### Saving to a local directory (Not preferred!)
 <details>
 <summary>Show instructions</summary>
 
-This method will not give you autocomplete on function inputs inside you IDE.
+Almost all of the functions of `pyaws` are wrappers for `bash` functions. The scripts for these bash functions are located in the `pyaws` repo and the python functions that call these `bash` functions assume that the `pyaws` module is located in you python environment's `site-packages` folder. However, each function that calls a bash script in `pyaws` has an optional parameter named `path_to_bash` so if this is your installation method of `pyaws`, then this parameter will always need to be set so that the `python` functions of `pyaws` know where to look to find the `bash` scripts. This method will also not give you autocomplete on function inputs inside you IDE.
 
-1. To keep things organized, I would create a `gitrepos` folder in your home directory with `mkdir ~/gitrepos`.
+1. Clone the master branch of the repo with `git clone --branch master <remote-repo-url>`
 
-2. `cd` into this directory and clone the master branch of the repo with `git clone --branch master <remote-repo-url>`
+2. Now each time you what to import `pyaws` into a python script, you need to add the following to the top of your script
 
-3. Now each time you what to import `pyaws` into a python script, you need to add the following to the top of your script
 ```
 from sys import path                                                           ▕
-path.append("/home/nicholas/GitRepos/pyaws")
+path.append("/path/to/where/you/cloned/pyaws")
+import pyaws
 ```
-4. Everything should work now.
+3. Everything should work now.
 </details>
