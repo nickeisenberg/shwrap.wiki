@@ -4,7 +4,7 @@ You can use pyaws in a couple of ways.
 <details>
 <summary>Show instructions</summary>
 
-`gpip` is essentially a `git` helper script that allows for a quick and easy way to create a python library and save the library to the location of your computer where `python` looks for the other existing libraries. `gpip` also recognizes actively sourced virtual-environments. The following is the source-code for `gpip`. See below for how to use to install `pyaws`. 
+`gpip` is essentially a `git` helper script that allows for a quick and easy way to create a python library and save the library to the location of your computer where `python` looks for the other existing libraries. At its core, all `gpip` does is clone git repos to the ocation on your computer where `python` looks for libraries. `gpip` also recognizes actively sourced virtual-environments so that if `gpip --install <gitrepo_http>` is run while in an actively-sources virtual-environment, the `gpip` with clone the repo to this specific virtual-environment's `site-packages` folder. The following is the source-code for `gpip`. See below for how to use to install `pyaws`. 
 
 ```
 #! /bin/bash
